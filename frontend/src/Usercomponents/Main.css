@@ -1,0 +1,137 @@
+/* Container for the whole page */
+.provider-main {
+  margin: 10px;
+}
+
+/* Navbar styling */
+.navbar {
+  height: 60px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  
+  backdrop-filter: blur(10px);
+  background-color: rgba(243, 244, 246, 0.85);
+
+}
+.navbar img{
+  height: 20px;
+  width: 30px;
+}
+.navbar input{
+  width: 50%;
+}
+.navbar input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+}
+.logo {
+  height: 40px;
+  margin-right: 20px;
+}
+
+.nav-items {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  flex: 1;
+}
+
+.nav-comp {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  color: #374151;
+}
+
+.nav-comp i {
+  font-size: 16px;
+  color: #1e3a8a;
+}
+
+.clickable {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.clickable:hover {
+  transform: translateY(-2px);
+  color: #1e3a8a;
+}
+
+/* Main content styling */
+.provider-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 40px;
+  padding: 0 20px;
+}
+
+.text-content {
+  flex: 1;
+  padding-right: 40px;
+}
+
+.heading {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #1e40af;
+  margin-bottom: 20px;
+}
+
+.subheading {
+  font-size: 1.2rem;
+  color: #4b5563;
+  margin-bottom: 30px;
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.features li {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  color: #4b5563;
+}
+
+/* Call-to-action button */
+.cta-button {
+  padding: 15px 30px;
+  background-color: #3b82f6;
+  color: white;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.cta-button:hover {
+  background-color: #2563eb;
+}
+
+.cta-button:active {
+  transform: scale(0.95);
+}
+
+/* Image section styling */
+.image-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-section img {
+  max-width: 450px;
+  width: 100%;
+  border-radius: 12px;
+}

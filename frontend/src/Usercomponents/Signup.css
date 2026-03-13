@@ -1,0 +1,102 @@
+/* Page background */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+}
+
+/* Main container */
+.signup-container {
+  width: 100%;
+  max-width: 420px;
+  margin: 80px auto;
+  background: #ffffff;
+  padding: 30px 28px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading */
+.signup-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #1f2937;
+}
+
+/* Form group */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+/* Labels */
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+/* Inputs */
+.form-group input {
+  padding: 11px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2);
+}
+
+/* Submit button */
+.sub-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  background-color: #4f46e5;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.sub-btn:hover {
+  background-color: #4338ca;
+  transform: translateY(-1px);
+}
+
+/* Provider signup button */
+.sign-p {
+  width: 100%;
+  margin-top: 12px;
+  padding: 11px;
+  background-color: transparent;
+  color: #4f46e5;
+  border: 2px solid #4f46e5;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.sign-p:hover {
+  background-color: #4f46e5;
+  color: #ffffff;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+  .signup-container {
+    margin: 40px 15px;
+    padding: 24px 20px;
+  }
+}

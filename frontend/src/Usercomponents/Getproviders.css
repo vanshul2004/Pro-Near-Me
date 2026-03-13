@@ -1,0 +1,144 @@
+.gpmain {
+    padding: 2rem;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f5f7fa;
+    min-height: 100vh;
+    cursor: pointer;
+  }
+  
+  .heading {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    color: #2c3e50;
+  }
+  
+  .provider-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .provider-card {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 1.2rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease;
+  }
+  
+  .provider-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .provider-card h3 {
+    margin-bottom: 0.6rem;
+    color: #007bff;
+  }
+  
+  .provider-card p {
+    margin: 0.3rem 0;
+    color: #333;
+  }
+  
+  .no-results {
+    text-align: center;
+    color: #888;
+    font-size: 1.2rem;
+  }
+  .modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    padding: 30px;
+    width: 90%;
+    max-width: 450px;
+    z-index: 1000;
+    text-align: center;
+    animation: fadeIn 0.3s ease-in-out;
+  }
+  
+  .modal h2 {
+    margin-bottom: 15px;
+    color: #333;
+  }
+  
+  .modal p {
+    margin: 8px 0;
+    font-size: 16px;
+    color: #555;
+  }
+  
+  .modal-buttons {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+  }
+  
+  .modal button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+  }
+  
+  .check-btn {
+    background-color: #2196f3;
+    color: white;
+  }
+  
+  .check-btn:hover {
+    background-color: #0b7dda;
+  }
+  
+  .book-btn {
+    background-color: #4caf50;
+    color: white;
+  }
+  
+  .book-btn:hover {
+    background-color: #3e8e41;
+  }
+  
+  .close-btn {
+    background-color: #f44336;
+    color: white;
+  }
+  
+  .close-btn:hover {
+    background-color: #d32f2f;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translate(-50%, -60%);
+    }
+    to {
+      opacity: 1;
+      transform: translate(-50%, -50%);
+    }
+  }
+  .modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(5px); /* this applies the blur */
+    background-color: rgba(0, 0, 0, 0.3); /* dark transparent overlay */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+  }
+  
